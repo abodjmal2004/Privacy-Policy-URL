@@ -1,0 +1,15 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local preview tooling
+_site/
+.jekyll-cache/
+.sass-cache/
+
+# Never commit secrets or local copies of user data
+*.env
+.env
+secrets.*
